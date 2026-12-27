@@ -5,6 +5,7 @@ longform:
   workflow: Default Workflow
   sceneFolder: /
   scenes:
+    - Table of Contents
     - Executive Summary
     - Prelude
     - - Who is this guide for
