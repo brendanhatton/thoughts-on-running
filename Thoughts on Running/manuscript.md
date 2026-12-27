@@ -11,10 +11,10 @@
   - [Patience](#patience)
   - [Consistency](#consistency)
   - [Three dimensions](#three-dimensions)
-   - [Endurance](#endurance)
-   - [Speed](#speed)
-   - [Strength](#strength)
-   - [Limiting factor](#limiting-factor)
+    - [Endurance](#endurance)
+    - [Speed](#speed)
+    - [Strength](#strength)
+    - [Limiting factor](#limiting-factor)
 - [Three key workouts](#three-key-workouts)
   - [Long run](#long-run)
   - [Intervals](#intervals)
@@ -39,9 +39,6 @@
 - [The body](#the-body)
   - [The body's energy systems](#the-bodys-energy-systems)
   - [The body's fuel systems](#the-bodys-fuel-systems)
-  - [Prevention](#prevention)
-  - [Mitigation](#mitigation)
-  - [When to think about fuelling?](#when-to-think-about-fuelling)
   - [The Central Governor Theory](#the-central-governor-theory)
   - [Running form](#running-form)
 - [Race Day](#race-day)
@@ -49,17 +46,7 @@
   - [Nothing new on race day](#nothing-new-on-race-day)
   - [Carb loading](#carb-loading)
   - [Running the race](#running-the-race)
-  - [How to pace](#how-to-pace)
-  - [Perceived effort vs speed](#perceived-effort-vs-speed)
-  - [Break the race into thirds (plus the start)](#break-the-race-into-thirds-plus-the-start)
-  - [Warm up](#warm-up)
-  - [The start](#the-start)
-  - [Nutrition](#nutrition)
-  - [Cramps](#cramps)
-  - [The wall](#the-wall)
   - [After race day](#after-race-day)
-  - [Post race blues](#post-race-blues)
-  - [Post race recovery](#post-race-recovery)
 - [Kids and running](#kids-and-running)
 - [References and recommended reading](#references-and-recommended-reading)
   - [Lore of Running](#lore-of-running)
@@ -494,7 +481,7 @@ There are two strategies available to address this scenario
 * Prevention
 * Mitigation
 
-## Prevention
+### Prevention
 Just, don't run out of fuel? Sure. So point one, the better trained you are, the more fuel your body will have (and the more efficiently it will use it). But if even the best runners will run out, what else can we do?
 Eat.
 Ingest carbohydrates, and have your body refuel while you are running. This is why runners eat gu, have carbohydrates drinks, drink coke, eat boiled potatoes, etc etc. The goal is to just get as much carbs into your body while you are running as you can. But be sure not to upset your stomach. Shoving things in your mouth while you are running is not the hard part, having the gut that can digest it is the hard part. This requires training. And as we will cover in race prep - nothing new on race day. This means either taking your own fuel to eat, or practising with what will be provided on race day beforehand. Rob de Castella had an unfortunate race day incident when he tried eating something new during a race that didn't agree with him. It was not pretty.
@@ -503,12 +490,12 @@ Note that the point of prevention is not to wait until you hit the wall to start
 
 [This](https://marathonhandbook.com/how-sabastian-sawe-fueled-his-sub-two-hour-marathon-london/) is a super interesting read about how Sebastian Sawe fuelled his sub two hour marathon, to give an idea of how serious this aspect is in elite events.
 
-## Mitigation
+### Mitigation
 When you run out of carbohydrates, you slow down, but the lights stay on. You can still walk and talk and breathe. This is probably because your body doesn't let you use all the fuel you have, but also because you have an alternate fuel source - fat.
 While the body will preference carbs, if there are none available it will use fat to power exercise. With training, fat can be almost as effective an energy sources as carbs are - but most runners almost never train using fat as a fuel. This is because when carbs are in your body, that is what will be used. In order to target fat as an energy source, you need to deplete yourself entirely of carbs - either by not eating them in the first place (think the [keto diet](https://en.wikipedia.org/wiki/Low-carbohydrate_diet#Ketogenic_diet), atkins diet, lchf, etc), or by doing your long run fasted. ie, avoid carbs at dinner the night before and then do your long run in the morning, avoiding all carbs. If your body's store is low enough, and you run far enough, you will force it to start using fat. And like any training, the more you do it, the more your body will adapt to make it efficient.
 With enough practice, your body will become proficient at switching between the two energy sources, greatly reducing the consequences of running out of carbs.
 
-## When to think about fuelling?
+### When to think about fuelling?
 If you have done reasonable training, any race under an hour should be fine without the need to fuel. 
 
 For races between 1 and 1.5 hours you might want to consider fuelling, but it is not critical.
@@ -635,7 +622,7 @@ You want your training to get you as well prepared as possible by practising eve
 
 Training is prepaying pain. The more pain you put yourself through in training, the less you'll have on the race day!
 
-## Carb loading
+### Carb loading
 
 Carb loading is an idea of eating a heap of pasta / potatoes / rice the night before your run, so you can use it as fuel to get through the race. These days it has largely been replaced by fuelling during the race. 
 To recap the nutrition section, most people will use carbs as their primary energy source. Most carbs are stored in the liver - enough for around 2 hours of relatively intense exercise - so it is good to make sure this it fully charged beforehand. But you can't go above 100% of your bodies capacity. Overeating the night before a race is just going to cause digestive issues before / during the race. The convenience of modern carb supplies (gels, gummies, drinks etc) means it is easier than ever to take on carbs during the race - keeping your body supplied with energy.
@@ -645,34 +632,34 @@ To recap the nutrition section, most people will use carbs as their primary ener
 ## Running the race
 
 The most efficient (and therefore fastest) race you can run is to run at an even pace that leaves you completely spent right at the finish line. This is because going faster uses more energy, so you'll have to slow down later in the race to compensate - but going slow and leaving some energy in reserve means you could have run faster. Now of course a precisely even pace that is the fastest you can run on the day is difficult to get right, but the closer you can get to that, the better your result will be.
-## How to pace
+### How to pace
 Some runners like to run by feel, some stick to strict pacing schedules and some are in between. I would suggest that until you have a good feel for racing, set a target pace to start with, and go no faster than the target pace until at least halfway through. If you are still feeling good, then gradually start increasing the speed - but keep in mind the last 5kms will feel a lot harder than the first 5kms, so wait until the last third (or beyond) before giving it everything. How to pick a target pace? Hopefully your training run has given you some idea of what's possible. There are calculators online that can convert the time at one distance to likely times as other distances - but keep in mind that you can run faster on race day than in training.
 
-## Perceived effort vs speed
+### Perceived effort vs speed
 As your body fatigues, a few things happen - you will tend to slow down, your perceived effort (how hard it _feels_ like you are running) will increase, or both. This is because you become less efficient as you fatigue - which is why you can run the first kilometer faster and with less effort than the 23rd.
 
 Combining the knowledge that perceived effort increases as you fatigue, and that your goal is to run an even pace for the whole race, you need to start at what feels like a relatively easy pace, and gradually increase the perceived effort, so that your actual pace stays even.
 
-## Break the race into thirds (plus the start)
+### Break the race into thirds (plus the start)
 I like to think of races in thirds - and this works for races of pretty much any distance. The first third is relatively easy, the middle third should feel 'ok', and the last third is where you spend anything you've got left. You can either use the kilometer markers, your GPS watch, or landmarks to track your progress through the course and know when you are finishing each section. In longer races, thinking of running from the start all the way to the finish is daunting. Ignore anything beyond the first third - just focus on getting to point A, and then focus on getting to point B, and so on. Sounds strange, but playing mental games with yourself really does help.
 
-## Warm up
+### Warm up
 Ideally you can do some sort of warm up before the race starts - otherwise your heart rate will skyrocket and your muscles are at risk of exploding. A gentle jog, a few strides or run throughs and you should be good to go. 
 If you have to warm up standing in the crowd at the start line, do your best jogging on the spot, jumping jacks, high knees, heels up at the back etc. Anything to get the muscle temperature up and the heart working a little. The longer the race, the less energy you'll want to spend on a warm up - but a little is still valuable.
-## The start
+### The start
 The start of a race is a bit special and deserves it's own section. Depending on the size and seriousness of the event, there might be official waves, or the whole thing might be self seeded. Your goal is to get through the first couple of kilometers as efficiently as possible. The ideal outcome is to be running at your desired pace in a straight line, and not having to dodge or get jostled by anyone - and that relies on somehow having a well organised self seeding. You want faster people to be in front of you, and slower people behind you - but thats easier said than done! Try and guess where you might want to be to start out. It's easy to get caught up in the energy and excitement and find yourself burning way too much energy by starting way too fast. After maybe a short spurt to get a bit of space, you want to take a few deep breathes, and make sure you are going relatively easy. The energy people spend ducking, diving, dodging, and weaving in the first 500m could probably be worth a couple of minutes if the used it in the last few kms instead!
 
-## Nutrition
+### Nutrition
 In a race over an hour or so, for maximum performance you really want to eat as much as your body can tolerate - the more fuel you can take on, the more fuel you'll have available, the lower the chance of this being the bottleneck that limits your performance. The longer the race, the more important nutrition becomes. Your body can store upto around 2 hours of energy - beyond that you definitely need to eat. But even shorter races might feel better with some energy inputs. 
 
-## Cramps
+### Cramps
 Cramps suck. They hurt, they're uncomfortable, they're unpredictable, and they slow you down. And sometimes it's hard to figure out why they happen. Cramps are involuntary muscle spasms, where the muscle will suddenly contract and there's nothing you can do but wait.
 The direct cause of cramps is like a short circuit - the nerves tell all the muscle fibres to contract all at once, so they do. But why the nerves do this is less clear. The current thinking is that most cramps are caused by fatigue or over-exertion - ie, pushing the muscles beyond what they have been trained to do. 
 Some older schools of thought linked cramps to low electrolytes especially sodium (ie salt) and magnesium - and while this might be the case for some people, supplementing them does not guarantee a cramp-free run. The most evidence for effectively avoiding cramps is to train more.
 
 Fun side note - when running my first road marathon, I made just about every mistake there was to make. Undertrained, under fuelled, went out too hard, exploded right on the 30km mark. Anyhow, as I was about 5kms from the finish, struggling along trying not to die, I got a cramp in my calf. Then in my quad. Then my other calf. And hamstring. All within about 30 seconds. I lost my balance and fell, literally lying in a gutter for a couple of minutes, totally unable to stand up. A spectator looked down at me and said "Don't give up". I responded with something like "Yup, I'll keep going as soon as I can stand up again". So, yeah. cramps are no fun.
 
-## The wall
+### The wall
 The most famous element of any marathon. Hitting the wall, carrying an elephant, catching a piano - all nicknames for the indescribable feeling of your body running out of fuel. For most people, this means depleting all of your carbohydrates, and switching to what is generally an untrained source of energy - fat. It's literally like you just ran out of petrol. At one point, you're cruising along thinking maybe you'll somehow get away with it and make it to the finish line. Then all of a sudden, the lights will dim. Your vision will go funny. You body will lose the ability to obey you. Moving forward at an sort of speed just isn't possible. You literally have run out of petrol. Your body has consumed all the carbs that were available, so now it has basically stopped. 
 You won't actually die, because you have plenty of fat available - but most people haven't trained to use fat, your available power might only be 25% of what it was. The physics means you can't possibly move anywhere near as fast as you were, until you can make more of your bodies preferred fuel source available again. You make this available by eating and drinking as many carbs as you can, trying to kick start your body again - but its going to take some time for your body to recover.  Which is why prevention is much better than cure - and prevention for hitting the wall is largely eating enough through to race to prevent it, and having done enough training to prepare your body to get to the finish line.
 
@@ -681,12 +668,12 @@ You won't actually die, because you have plenty of fat available - but most peop
 ## After race day
 You ran the race and you survived, woohoo and congratulations! I hope you enjoyed the day, and did your training justice.
 
-## Post race blues
+### Post race blues
 Something that surprised me after my first big race was the blues that hit. My goal was done, I didn't really have anything lined up next and just felt pretty bummed for a while. Rest assured, this is totally normal and lots of people experience it - it too shall pass. 
 
 Rest up, basking in the glory of your result (or licking your wounds / learning from mistakes). Maybe you want to look for another event to race in. Maybe you have sworn off running and never want to put on a pair of shoes again. In a few days, the pain will be forgotten and you'll probably just remember the good parts. And you'll want to do it again. But your mind and body needs to work through the post race comedown, so be patient.
 
-## Post race recovery
+### Post race recovery
 Many events extract a huge toll on your body. Races are when we push ourselves further and faster than usual - maybe than ever before. Your body let you do that, and got you to the finish line. But now you need to respect it. That level of effort and accomplishment comes with a price. You need to take it easy for the days and weeks after a race. The bigger the effort on race day, the longer the recovery. 
 
 Soon after the race finishes, eating and drink what you can. Rest, maybe some gentle stretches, maybe a light massage. But ultimately it is time that will fix your body.

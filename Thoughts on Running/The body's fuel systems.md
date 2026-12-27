@@ -11,7 +11,7 @@ There are two strategies available to address this scenario
 * Prevention
 * Mitigation
 
-## Prevention
+### Prevention
 Just, don't run out of fuel? Sure. So point one, the better trained you are, the more fuel your body will have (and the more efficiently it will use it). But if even the best runners will run out, what else can we do?
 Eat.
 Ingest carbohydrates, and have your body refuel while you are running. This is why runners eat gu, have carbohydrates drinks, drink coke, eat boiled potatoes, etc etc. The goal is to just get as much carbs into your body while you are running as you can. But be sure not to upset your stomach. Shoving things in your mouth while you are running is not the hard part, having the gut that can digest it is the hard part. This requires training. And as we will cover in race prep - nothing new on race day. This means either taking your own fuel to eat, or practising with what will be provided on race day beforehand. Rob de Castella had an unfortunate race day incident when he tried eating something new during a race that didn't agree with him. It was not pretty.
@@ -20,12 +20,12 @@ Note that the point of prevention is not to wait until you hit the wall to start
 
 [This](https://marathonhandbook.com/how-sabastian-sawe-fueled-his-sub-two-hour-marathon-london/) is a super interesting read about how Sebastian Sawe fuelled his sub two hour marathon, to give an idea of how serious this aspect is in elite events.
 
-## Mitigation
+### Mitigation
 When you run out of carbohydrates, you slow down, but the lights stay on. You can still walk and talk and breathe. This is probably because your body doesn't let you use all the fuel you have, but also because you have an alternate fuel source - fat.
 While the body will preference carbs, if there are none available it will use fat to power exercise. With training, fat can be almost as effective an energy sources as carbs are - but most runners almost never train using fat as a fuel. This is because when carbs are in your body, that is what will be used. In order to target fat as an energy source, you need to deplete yourself entirely of carbs - either by not eating them in the first place (think the [keto diet](https://en.wikipedia.org/wiki/Low-carbohydrate_diet#Ketogenic_diet), atkins diet, lchf, etc), or by doing your long run fasted. ie, avoid carbs at dinner the night before and then do your long run in the morning, avoiding all carbs. If your body's store is low enough, and you run far enough, you will force it to start using fat. And like any training, the more you do it, the more your body will adapt to make it efficient.
 With enough practice, your body will become proficient at switching between the two energy sources, greatly reducing the consequences of running out of carbs.
 
-## When to think about fuelling?
+### When to think about fuelling?
 If you have done reasonable training, any race under an hour should be fine without the need to fuel. 
 
 For races between 1 and 1.5 hours you might want to consider fuelling, but it is not critical.

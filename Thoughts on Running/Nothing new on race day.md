@@ -23,7 +23,7 @@ You want your training to get you as well prepared as possible by practising eve
 
 Training is prepaying pain. The more pain you put yourself through in training, the less you'll have on the race day!
 
-## Carb loading
+### Carb loading
 
 Carb loading is an idea of eating a heap of pasta / potatoes / rice the night before your run, so you can use it as fuel to get through the race. These days it has largely been replaced by fuelling during the race. 
 To recap the nutrition section, most people will use carbs as their primary energy source. Most carbs are stored in the liver - enough for around 2 hours of relatively intense exercise - so it is good to make sure this it fully charged beforehand. But you can't go above 100% of your bodies capacity. Overeating the night before a race is just going to cause digestive issues before / during the race. The convenience of modern carb supplies (gels, gummies, drinks etc) means it is easier than ever to take on carbs during the race - keeping your body supplied with energy.
