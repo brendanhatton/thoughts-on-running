@@ -1,4 +1,4 @@
-# Contents
+# Thoughts on Running
 - [Executive Summary](#executive-summary)
 - [Prelude](#prelude)
   - [Who is this guide for?](#who-is-this-guide-for)
