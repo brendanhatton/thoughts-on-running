@@ -102,10 +102,6 @@ Prevention is better than cure, in most of life, but specifically referring to i
 ---
 
 # Prelude
-[Who is this guide for](Who%20is%20this%20guide%20for.md)\
-[About me](About%20me.md)\
-[Disclaimer](Disclaimer.md)\
-[I am confused](I%20am%20confused.md)
 
 
 ---
@@ -171,9 +167,7 @@ Don't overthink it. It's not complicated. People have been running for a long ti
 ---
 
 # Principles of running
-[Patience](Patience.md)\
-[Consistency](Consistency.md)\
-[Three dimensions](Three%20dimensions.md)
+
 
 
 ---
@@ -226,9 +220,7 @@ The [Theory of Constraints](https://en.wikipedia.org/wiki/Theory_of_constraints)
 ---
 
 # Three key workouts
-[Long run](Long%20run.md)\
-[Intervals](Intervals.md)\
-[Hills](Hills.md)
+
 
 
 ---
@@ -355,10 +347,10 @@ I would also add to this rule that you can only increase one of volume, intensit
 
 To give some sense of what different levels of volume actually look like: a casual runner might cover 20–30 kilometres a week. An enthusiastic amateur is probably somewhere in the 50–90 kilometre range. More than that, and you're in serious runner territory. Elite runners typically cover 150–200 kilometres a week, week after week, for years. Sabastian Sawe (who broke 2 hours for the marathon and world record holder) reportedly [exceeded 240 kilometres per week](https://theconversation.com/how-2-men-smashed-through-a-marathon-barrier-long-thought-unbreakable-281522). Which is, frankly, a number that is difficult to fully comprehend.
 
-An interesting side effect about training that you might not appreciate at first - training does make you faster, but probably more beneficial is that makes your body capable of handling more training. And more training, done consistently over time, makes you faster still - in a compounding effect. This is one of the reasons the best runners in the world have often been running seriously for a decade or more — they've spent years building a base that allows them to train at volumes that would destroy a less-prepared body. [[Patience]] is key.
+An interesting side effect about training that you might not appreciate at first - training does make you faster, but probably more beneficial is that makes your body capable of handling more training. And more training, done consistently over time, makes you faster still - in a compounding effect. This is one of the reasons the best runners in the world have often been running seriously for a decade or more — they've spent years building a base that allows them to train at volumes that would destroy a less-prepared body. [Patience](Patience.md) is key.
 
 ## Length of your longest long run
-As described in [[Long run]], recent research shows that an even better predictor of injury than overall volume, is the difference between your longest run and your average run. ie, is there a spike or outlier in your longest run? In addition to being gradual and intentional about the growth of your overall volume, you need to be equally careful to control the growth of each training session.
+As described in [Long run](Long%20run.md), recent research shows that an even better predictor of injury than overall volume, is the difference between your longest run and your average run. ie, is there a spike or outlier in your longest run? In addition to being gradual and intentional about the growth of your overall volume, you need to be equally careful to control the growth of each training session.
 
 ## Intensity
 Most runners do the majority of their runs at a relatively easy pace. [Kilian Jornet](https://en.wikipedia.org/wiki/K%C3%ADlian_Jornet) (one of / the greatest ultra runner ever) [does 80% of his training in zone 1](https://marathonhandbook.com/kilian-jornet-is-back-at-western-states-hes-been-cooking-himself-to-get-ready/)! (Zone 1 is the lowest heart rate zone, zone 5 is the highest - so this is super low intensity). When its time to run hard, run hard, but most of the time run easy. Remember that you are seeking the minimum effective dose - you want to do the minimum amount of work needed to get your body to adapt, and most aerobic adaptations come from low intensity running. Consistency is where most benefit comes from, rather than effort.
@@ -460,10 +452,7 @@ Training is subject the the law of diminishing returns - meaning that the fitter
 ---
 
 # The body
-[The body's energy systems](The%20body's%20energy%20systems.md)\
-[The body's fuel systems](The%20body's%20fuel%20systems.md)\
-[The Central Governor Theory](The%20Central%20Governor%20Theory.md)\
-[Running form](Running%20form.md)
+
 
 
 ---
@@ -593,12 +582,7 @@ Having said that, it is possible to over pronate, which can cause problems. This
 ---
 
 # Race Day
-So the day you've been preparing for is finally here. How do you make the most of your training? Given the time, energy, effort and money that entering a race costs, most people understandably want to complete it as fast as they can.  Here is some advice I have learned -mostly the hard way - along the way:
-
-[Tapering](Tapering.md)\
-[Nothing new on race day](Nothing%20new%20on%20race%20day.md)\
-[Running the race](Running%20the%20race.md)\
-[After race day](After%20race%20day.md)
+So the day you've been preparing for is finally here. How do you make the most of your training? Given the time, energy, effort and money that entering a race costs, most people understandably want to complete it as fast as they can.  Here is some advice I have learned -mostly the hard way - along the way.
 
 
 ---
