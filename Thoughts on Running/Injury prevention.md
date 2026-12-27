@@ -46,7 +46,7 @@ Most running injuries start small. Something feels a bit tight, or a bit sore. I
 
 ## Rehab
 So you've been injured. You were smart and didn't try to push through. The immediate pain is over. What next?  
-First, I'd like to remind you of the [[Disclaimer]] - I am not a medical professional, this is not medical advice. This is my experience, and if you choose to follow it, you do so at your own risk.
+First, I'd like to remind you of the [Disclaimer](#disclaimer) - I am not a medical professional, this is not medical advice. This is my experience, and if you choose to follow it, you do so at your own risk.
 So, in my experience:
 Rest alone will usually not be enough to get you better - or at least not in a timely fashion. The principle of recovery  is to load, without overloading. 
 You want to load the damaged muscle / tendon so that it stimulates growth and strengthening, without overloading it and creating more damage. This is why most prescribed recovery exercises will be initially non weight bearing, then weight bearing, and only right at the end, with impact (ie, running or similar). Each stage represents an increasing demand on your body, and overloading at any point takes you back a step by causing more damage. As with anything related to training the body, gradually increase the load, without overloading, and your body will adapt over time.

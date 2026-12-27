@@ -6,7 +6,7 @@ So lifting weights causes your body to grow more muscle fibres, which makes you 
 
 Part of running is creating new muscle fibres, but the strongest people are not the fastest runners, and vice versa.
 
-In part, this is because of the [[Three dimensions]] of running fitness, ie strength is just one component. But there is a lot more detail about how training works.
+In part, this is because of the [Three dimensions](#three-dimensions) of running fitness, ie strength is just one component. But there is a lot more detail about how training works.
 
 Most runners operate in the [aerobic zone](https://en.wikipedia.org/wiki/Aerobic_exercise), meaning the key factors are legs, lungs, and heart. But what actually changes when you train these?
 
