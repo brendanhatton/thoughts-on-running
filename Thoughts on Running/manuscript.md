@@ -32,7 +32,7 @@ Prevention is better than cure, in most of life, but specifically referring to i
 ---
 
 # Prelude
-[[Who is this guide for]]
+[[Who is this guide for]]\
 [[About me]]
 [[Disclaimer]]
 [[I am confused]]
@@ -466,14 +466,14 @@ Running form refers to how you hold and move your body when you are running. For
 
 Form is important because it will impact how efficiently you move forward, and whether you are unnecessarily increasing your risk of injury
 
-# The core
+### The core
 Good running form requires a strong, stable core. When running, your arms and legs should move, the rest of your body, not so much. Think of trying to run on sand vs on the road. The road is much easier because you have a strong, stable object to push off against. The sand is squishy and moves around, and costs you energy that is wasted instead of converted to forward motion. 
 
 The same applies to your core. The more stable your core is, the more efficiently your legs can push you forward.
 
 A strong core will also help you keep good posture, which is critical. Your torso should be fairly upright, shoulders wide, chest open, head upright - this will maximise the effectiveness of your lungs and breathing. 
 
-## Stride length / cadence
+### Stride length / cadence
 Stride length is how much distance you cover with each step. Cadence is how many steps you take in a given time (usually per minute). These are related because you could cover 100 metres in 20 seconds using 100 steps of 1 metre and a cadence of 300, or you could cover the same distance in the same time using 20 steps of 5 metres, with a cadence of 60. ie, for a given speed, bigger strides means lower cadence and vice versa.
 
 Story time: when I started running as a kid, my theory - which felt entirely logical at the time - was that the person who took the fewest steps would win, because bigger steps meant covering more ground faster. So I focused on taking as few steps as I could, making my strides as long as possible - inadvertently bounding along with huge vertical motion and landing heavily with each step. Surprisingly, this was a terrible idea - one that I am still struggling to undo today, and I suspect they're behind a good portion of the injuries I've accumulated since. Do as I say, not as I did. 
@@ -488,7 +488,7 @@ Overstriding is taking steps that are too large. More specifically, when your fo
 
 A more efficient stride is to land close to your centre of mass, and have your stride push out behind you. This removes the braking effect, and is likely to encourage less vertical motion and therefore less impact. For most of us office workers that sit all day, we will need to stretch our hips flexors to allow a longer stride behind us.
 
-## Foot strike
+### Foot strike
 Closely related to stride length, foot strike describes which part of the foot you land on. 
 Runners that overstride are forced to land on their heels, and this is called heel striking. It has some associated problems described above.
 
@@ -496,20 +496,22 @@ Runners that land underneath their body are more likely to land with a flat foot
 
 Some runners manage to land on their toes. I have deliberately tried to figure out how they do this but can't. If you can manage it, it is called toe striking, and places a lot of strain on your calves and achilles, so is probably not ideal.
 
-## Barefoot running
+### Barefoot running
 Like many, I was pretty inspired by [Born To Run](https://en.wikipedia.org/wiki/Born_to_Run_(McDougall_book)), and the idea that we have evolved for millions of years to learn to run without shoes, but have only been wearing shoes for ~100 years. It seems logical that our bodies would naturally be more suited to running barefoot. Unfortunately our modern environment no longer really lets us - concrete, broken glass, other rubbish makes it hazardous where most of us live. However, this doesn't mean we can't learn anything from this line of thinking. Find a patch of grass — somewhere you're confident is free of anything that'll cut your feet — and go for a short jog without shoes. Pay attention to how you land. Notice what feels comfortable and what doesn't. Try varying your pace and observe how your stride naturally changes. Most people find, almost immediately, that they start taking shorter steps, their cadence picks up, and they become noticeably lighter on their feet. The reason is obvious once you experience it: without cushioning, landing heavily hurts. So your body stops doing it. Shoes, specifically cushioned shoes, stop this feedback, and allow you to run in a way that is unnatural for your body. Instead of getting direct feedback every step, shoes allow you to mask these problems... until they no longer can, and you get injured.
 It makes sense to me to think of what would be a natural stride if you were barefoot, and trying to preserve that style even when you are wearing shoes.
 
-## Running Surfaces
+Those of you of a sufficient vintage might recall the popularity of the Vibram Five Fingers, a type of shoe intended to mimic barefoot running, but safe for the modern environment. Unfortunately their business was torpedoed when a study showed people using this product were at higher risk of injury, while they continued to advertise lower risk - and they were sued for [false advertising](https://www.bbc.com/news/business-27335251).
+
+### Running Surfaces
 Modern shoes do a lot of work absorbing the shock of each foot strike. We can also reduce the impact by running on softer surfaces - ie, get off the road / pavement. Dirt trails, fire roads, anything softer than concrete will lessen the impact of each step. 
 
-## Glutes
+### Glutes
 The [Gluteus Maximus](https://en.wikipedia.org/wiki/Gluteus_maximus) is the largest muscle in the entire body, and is designed to move you forward. However, the modern lifestyle of sitting and being immobile for most of our time means that many people have under-active glutes. I strongly advise throwing some [glute activation exercises](https://www.runnersworld.com/uk/training/cross-training/a773632/glute-activation-exercises/) into your routine, and then consciously trying to activate them when you are running.
 
-## Hip Flexors
+### Hip Flexors
 Hip flexors are the muscles at the front of your hips that connect to your thighs. How far you can stride behind you is likely limited by the flexibility of your hip flexors. Sitting in a chair all day every day, where your thighs are at 90 degrees to your torso shortens these muscles. This will limit your ability to do the push part of the stride behind you. Gradually and consistently stretching your hip flexors will allow a more natural and efficient stride.
 
-## Pronation
+### Pronation
 [Pronation](https://en.wikipedia.org/wiki/Pronation_of_the_foot) refers to the "rolling in" of the feet during the landing phase of each stride. Pronation is sometimes demonised, and targeted as a problem that needs to be "fixed" by specific footwear. However pronation is a perfectly normal feature of the body, and designed to help absorb of the shock of each foot strike. Without pronation, the impact will be taken on by the bones and other tendons and ligaments. 
 
 Having said that, it is possible to over pronate, which can cause problems. This is an area I am not super familiar with, so if you are concerned you should seek professional advice. Ideally from a specialist that is also a runner or knows how 'special' runners are.
