@@ -11,10 +11,10 @@
   - [Patience](#patience)
   - [Consistency](#consistency)
   - [Three dimensions](#three-dimensions)
-  - [Endurance](#endurance)
-  - [Speed](#speed)
-  - [Strength](#strength)
-  - [Limiting factor](#limiting-factor)
+   - [Endurance](#endurance)
+   - [Speed](#speed)
+   - [Strength](#strength)
+   - [Limiting factor](#limiting-factor)
 - [Three key workouts](#three-key-workouts)
   - [Long run](#long-run)
   - [Intervals](#intervals)
@@ -173,6 +173,9 @@ Don't overthink it. It's not complicated. People have been running for a long ti
 
 # Principles of running
 
+  - [Patience](#patience)
+  - [Consistency](#consistency)
+  - [Three dimensions](#three-dimensions)
 
 
 ---
@@ -226,7 +229,9 @@ The [Theory of Constraints](https://en.wikipedia.org/wiki/Theory_of_constraints)
 
 # Three key workouts
 
-
+  - [Long run](#long-run)
+  - [Intervals](#intervals)
+  - [Hills](#hills)
 
 ---
 
