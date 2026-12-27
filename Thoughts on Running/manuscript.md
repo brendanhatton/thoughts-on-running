@@ -103,6 +103,11 @@ Prevention is better than cure, in most of life, but specifically referring to i
 
 # Prelude
 
+  - [Who is this guide for?](#who-is-this-guide-for)
+  - [About me](#about-me)
+  - [Disclaimer](#disclaimer)
+  - [I am confused](#i-am-confused)
+
 
 ---
 
