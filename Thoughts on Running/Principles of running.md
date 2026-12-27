@@ -1,4 +1,4 @@
 # Principles of running
-[[Patience]]
-[[Consistency]]
-[[Three dimensions]]
+[Patience](Patience.md)\
+[Consistency](Consistency.md)\
+[Three dimensions](Three%20dimensions.md)\
