@@ -1,144 +1,74 @@
-`- [Executive Summary](#executive-summary)`
-
-`- [Prelude](#prelude)`
-
-`- [Who is this guide for?](#who-is-this-guide-for)`
-
-`- [About me](#about-me)`
-
-`- [Disclaimer](#disclaimer)`
-
-`- [I am confused](#i-am-confused)`
-
-`- [Getting started](#getting-started)`
-
-`- [Just Do It](#just-do-it)`
-
-`- [Principles of running](#principles-of-running)`
-
-`- [Patience](#patience)`
-
-`- [Consistency](#consistency)`
-
-`- [Three dimensions](#three-dimensions)`
-
-`- [Endurance](#endurance)`
-
-`- [Speed](#speed)`
-
-`- [Strength](#strength)`
-
-`- [Limiting factor](#limiting-factor)`
-
-`- [Three key workouts](#three-key-workouts)`
-
-`- [Long run](#long-run)`
-
-`- [Intervals](#intervals)`
-
-`- [Hills](#hills)`
-
-`- [Injury prevention](#injury-prevention)`
-
-`- [Volume](#volume)`
-
-`- [Length of your longest long run](#length-of-your-longest-long-run)`
-
-`- [Intensity](#intensity)`
-
-`- [Conditioning](#conditioning)`
-
-`- [Listen to the niggle](#listen-to-the-niggle)`
-
-`- [Rehab](#rehab)`
-
-`- [Recovery](#recovery)`
-
-`- [How training works](#how-training-works)`
-
-`- [Heart](#heart)`
-
-`- [Lungs](#lungs)`
-
-`- [Legs](#legs)`
-
-`- [Endurance](#endurance-1)`
-
-`- [VO2 max](#vo2-max)`
-
-`- [Digestion](#digestion)`
-
-`- [Minimum effective dose](#minimum-effective-dose)`
-
-`- [Diminishing returns](#diminishing-returns)`
-
-`- [The body](#the-body)`
-
-`- [The body's energy systems](#the-bodys-energy-systems)`
-
-`- [The body's fuel systems](#the-bodys-fuel-systems)`
-
-`- [Prevention](#prevention)`
-
-`- [Mitigation](#mitigation)`
-
-`- [When to think about fuelling?](#when-to-think-about-fuelling)`
-
-`- [The Central Governor Theory](#the-central-governor-theory)`
-
-`- [Running form](#running-form)`
-
-`- [Race Day](#race-day)`
-
-`- [Tapering](#tapering)`
-
-`- [Nothing new on race day](#nothing-new-on-race-day)`
-
-`- [Carb loading](#carb-loading)`
-
-`- [Running the race](#running-the-race)`
-
-`- [How to pace](#how-to-pace)`
-
-`- [Perceived effort vs speed](#perceived-effort-vs-speed)`
-
-`- [Break the race into thirds (plus the start)](#break-the-race-into-thirds-plus-the-start)`
-
-`- [Warm up](#warm-up)`
-
-`- [The start](#the-start)`
-
-`- [Nutrition](#nutrition)`
-
-`- [Cramps](#cramps)`
-
-`- [The wall](#the-wall)`
-
-`- [After race day](#after-race-day)`
-
-`- [Post race blues](#post-race-blues)`
-
-`- [Post race recovery](#post-race-recovery)`
-
-`- [Kids and running](#kids-and-running)`
-
-`- [References and recommended reading](#references-and-recommended-reading)`
-
-`- [Lore of Running](#lore-of-running)`
-
-`- [Born to Run](#born-to-run)`
-
-`- [Ultramarathon Man: Confessions of an All-Night Runner](#ultramarathon-man-confessions-of-an-all-night-runner)`
-
-`- [What I Talk About When I Talk About Running](#what-i-talk-about-when-i-talk-about-running)`
-
-`- [The terrible and wonderful reasons why I run long distances](#the-terrible-and-wonderful-reasons-why-i-run-long-distances)`
-
-`- [The Perfect Mile](#the-perfect-mile)`
-
-`- [Heart of a Champion](#heart-of-a-champion)`
-
-`- [Jeff Galloway presentation](#jeff-galloway-presentation)`
+- [Executive Summary](#executive-summary)
+- [Prelude](#prelude)
+  - [Who is this guide for?](#who-is-this-guide-for)
+  - [About me](#about-me)
+  - [Disclaimer](#disclaimer)
+  - [I am confused](#i-am-confused)
+- [Getting started](#getting-started)
+- [Just Do It](#just-do-it)
+- [Principles of running](#principles-of-running)
+  - [Patience](#patience)
+  - [Consistency](#consistency)
+  - [Three dimensions](#three-dimensions)
+  - [Endurance](#endurance)
+  - [Speed](#speed)
+  - [Strength](#strength)
+  - [Limiting factor](#limiting-factor)
+- [Three key workouts](#three-key-workouts)
+  - [Long run](#long-run)
+  - [Intervals](#intervals)
+  - [Hills](#hills)
+- [Injury prevention](#injury-prevention)
+  - [Volume](#volume)
+  - [Length of your longest long run](#length-of-your-longest-long-run)
+  - [Intensity](#intensity)
+  - [Conditioning](#conditioning)
+  - [Listen to the niggle](#listen-to-the-niggle)
+  - [Rehab](#rehab)
+- [Recovery](#recovery)
+- [How training works](#how-training-works)
+  - [Heart](#heart)
+  - [Lungs](#lungs)
+  - [Legs](#legs)
+  - [Endurance](#endurance-1)
+  - [VO2 max](#vo2-max)
+  - [Digestion](#digestion)
+  - [Minimum effective dose](#minimum-effective-dose)
+  - [Diminishing returns](#diminishing-returns)
+- [The body](#the-body)
+  - [The body's energy systems](#the-bodys-energy-systems)
+  - [The body's fuel systems](#the-bodys-fuel-systems)
+  - [Prevention](#prevention)
+  - [Mitigation](#mitigation)
+  - [When to think about fuelling?](#when-to-think-about-fuelling)
+  - [The Central Governor Theory](#the-central-governor-theory)
+  - [Running form](#running-form)
+- [Race Day](#race-day)
+  - [Tapering](#tapering)
+  - [Nothing new on race day](#nothing-new-on-race-day)
+  - [Carb loading](#carb-loading)
+  - [Running the race](#running-the-race)
+  - [How to pace](#how-to-pace)
+  - [Perceived effort vs speed](#perceived-effort-vs-speed)
+  - [Break the race into thirds (plus the start)](#break-the-race-into-thirds-plus-the-start)
+  - [Warm up](#warm-up)
+  - [The start](#the-start)
+  - [Nutrition](#nutrition)
+  - [Cramps](#cramps)
+  - [The wall](#the-wall)
+  - [After race day](#after-race-day)
+  - [Post race blues](#post-race-blues)
+  - [Post race recovery](#post-race-recovery)
+- [Kids and running](#kids-and-running)
+- [References and recommended reading](#references-and-recommended-reading)
+  - [Lore of Running](#lore-of-running)
+  - [Born to Run](#born-to-run)
+  - [Ultramarathon Man: Confessions of an All-Night Runner](#ultramarathon-man-confessions-of-an-all-night-runner)
+  - [What I Talk About When I Talk About Running](#what-i-talk-about-when-i-talk-about-running)
+  - [The terrible and wonderful reasons why I run long distances](#the-terrible-and-wonderful-reasons-why-i-run-long-distances)
+  - [The Perfect Mile](#the-perfect-mile)
+  - [Heart of a Champion](#heart-of-a-champion)
+  - [Jeff Galloway presentation](#jeff-galloway-presentation)
 
 ---
 
@@ -174,7 +104,7 @@ Prevention is better than cure, in most of life, but specifically referring to i
 [Who is this guide for](Who%20is%20this%20guide%20for.md)\
 [About me](About%20me.md)\
 [Disclaimer](Disclaimer.md)\
-[I am confused](I%20am%20confused.md)\
+[I am confused](I%20am%20confused.md)
 
 
 ---
@@ -242,7 +172,7 @@ Don't overthink it. It's not complicated. People have been running for a long ti
 # Principles of running
 [Patience](Patience.md)\
 [Consistency](Consistency.md)\
-[Three dimensions](Three%20dimensions.md)\
+[Three dimensions](Three%20dimensions.md)
 
 
 ---
@@ -297,7 +227,7 @@ The [Theory of Constraints](https://en.wikipedia.org/wiki/Theory_of_constraints)
 # Three key workouts
 [Long run](Long%20run.md)\
 [Intervals](Intervals.md)\
-[Hills](Hills.md)\
+[Hills](Hills.md)
 
 
 ---
@@ -532,7 +462,7 @@ Training is subject the the law of diminishing returns - meaning that the fitter
 [The body's energy systems](The%20body's%20energy%20systems.md)\
 [The body's fuel systems](The%20body's%20fuel%20systems.md)\
 [The Central Governor Theory](The%20Central%20Governor%20Theory.md)\
-[Running form](Running%20form.md)\
+[Running form](Running%20form.md)
 
 
 ---
@@ -667,7 +597,7 @@ So the day you've been preparing for is finally here. How do you make the most o
 [Tapering](Tapering.md)\
 [Nothing new on race day](Nothing%20new%20on%20race%20day.md)\
 [Running the race](Running%20the%20race.md)\
-[After race day](After%20race%20day.md)\
+[After race day](After%20race%20day.md)
 
 
 ---
