@@ -1,7 +1,7 @@
 ## Long run
 The long run is the most important session of the week, meaning that it offers the most benefit and produces the greatest improvement. It mostly targets the endurance dimension of fitness, but will benefit the other dimensions too.
 
-A long run is just that, a run that is significantly longer than your other runs. What I mean by long is building to 90 - 150 minutes, or 16 - 25kms. Running this distance forces your body to adapt in several ways. You will increase in endurance, your body will store more fuel, your muscles will be able to function for longer, and your aerobic system (heart, lungs and oxygen based muscle activity) will become more efficient. This is the most valuable run because it creates so many adaptations in the body.
+A long run is just that, a run that is significantly longer than your other runs. What I mean by long is building to 90 - 150 minutes, or 16 - 25km. Running this distance forces your body to adapt in several ways. You will increase in endurance, your body will store more fuel, your muscles will be able to function for longer, and your aerobic system (heart, lungs and oxygen based muscle activity) will become more efficient. This is the most valuable run because it creates so many adaptations in the body.
 
 ### How to get started
 Having read the importance of [patience](#patience) and [consistency](#consistency), you wouldn't jump into anything significantly longer than your current sessions, would you? Good, I thought not.

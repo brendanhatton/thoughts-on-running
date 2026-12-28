@@ -7,12 +7,12 @@ Shoes, clothes, hats, sunscreen, etc. are all things that should be very easy to
 
 You'll want a low risk dinner the night before - I go for basic comfort food (spaghetti bolognaise). It's not the time to try something new or adventurous. Watch [this video](https://www.youtube.com/watch?v=pViwzUzVtdw) for a devastating mistake by Hans Troyer before the Western States 100, 2026. Same goes for breakfast, make sure it's something you are used to running with. It's not the time to try a third bowl of porridge, or a new super smoothie etc. 
 
-Drinks and nutrition during the event are a little harder - particularly if you are relying on what will be provided along the course. But most races will provide some information about the brands and types of food and drink available on the way - its a good idea to try it out in a couple of training runs beforehand. You *really* don't want to discover on the day that the energy drink they provide on the course violently disagrees with your digestive system. You also might want to try out how much food works for you. For example, you might want to try consuming 50 grams of carbs every 10kms, or 20 every 5kms - you really want to work out what feels best for your body before race day. (For reference, elites aim for 100-120 grams per hour).
+Drinks and nutrition during the event are a little harder - particularly if you are relying on what will be provided along the course. But most races will provide some information about the brands and types of food and drink available on the way - it's a good idea to try it out in a couple of training runs beforehand. You *really* don't want to discover on the day that the energy drink they provide on the course violently disagrees with your digestive system. You also might want to try out how much food works for you. For example, you might want to try consuming 50 grams of carbs every 10km, or 20 every 5km - you really want to work out what feels best for your body before race day. (For reference, elites aim for 100-120 grams per hour).
 
 It's worth familiarising yourself with the course so you know where you are and what is coming up. Ideally you would run on as much of the course beforehand as you can. While that might not always be possible, you want to get as close to race day conditions in your training as you can. Think of things like:
 * What is the terrain? Hilly or flat?
 * What is the surface? Road, grass, fire trail, sand?
-* What will the temperature likely to be?
+* What is the temperature likely to be?
 * How far apart are the aid stations? Will you need to carry water and food?
 * Are there single track sections to be aware of where you could get stuck behind other runners
 * What time of day will you be running?

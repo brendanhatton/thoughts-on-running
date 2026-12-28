@@ -6,4 +6,4 @@ Consistency is your friend. You want to be sustainable, consistent, and focus on
 
 Trying to run too far, too fast, will guarantee illness and / or injury, forcing you to stop running and slowing down your long term progress. 
 
-To give some perspective, a famous Australian running coach once said "after a runner has been on a high volume program (150kms+ per week) for three or four years, then you'll know what they are capable of". 
+To give some perspective, a famous Australian running coach once said "after a runner has been on a high volume program (150km+ per week) for three or four years, then you'll know what they are capable of". 

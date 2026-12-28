@@ -4,7 +4,7 @@ When some physical load is put on us, our bodies naturally adapt to be able to b
 
 So lifting weights causes your body to grow more muscle fibres, which makes you better able to lift that weight (and larger weights) in the future.
 
-Part of running is creating new muscle fibres, but the strongest people are not the fastest runners, and vice versa.
+Part of running is increasing the size and strength of muscle fibres, but the strongest people are not the fastest runners, and vice versa.
 
 In part, this is because of the [Three dimensions](#three-dimensions) of running fitness, ie strength is just one component. But there is a lot more detail about how training works.
 
@@ -13,7 +13,7 @@ Most runners operate in the [aerobic zone](https://en.wikipedia.org/wiki/Aerobic
 ## Heart
 Your heart pumps blood around your body. When you are exercising, your muscles need blood primarily to supply oxygen. A heart that is stronger and can pump more blood will make more oxygen available to your muscles. 
 An indicator of your heart's condition is your resting heart rate. As you become fitter, your resting heart rate becomes lower - ie, you need fewer heartbeats to meet your body's requirements at rest.
-Your [maximum heart rate](https://en.wikipedia.org/wiki/Heart_rate#Maximum_heart_rate) is a little different, it is unlikely to move much as a result of fitness. One rule of thumb for maximum heart rate is 220 minus your age - but this is super rough and can vary a lot from person to person. A more accurate measure for you is to conduct a [field test](https://www.mcmillanrunning.com/max-heart-rate-calculator/#how-to-field-test-your-real-max-hr-the-mcmillan-field-test).
+Your [maximum heart rate](https://en.wikipedia.org/wiki/Heart_rate#Maximum_heart_rate) is a little different, it is unlikely to move much as a result of fitness. One rule of thumb for maximum heart rate is 220 minus your age - but this is super rough and can vary a lot from person to person. A more accurate measure for you is to conduct a [field test](https://www.mcmillanrunning.com/max-heart-rate-calculator/#how-to-field-test-your-real-max-hr-the-mcmillan-field-test). (Note this is an intense effort - beginners or those with heart conditions should get medical advice first - refer to my [disclaimer](#disclaimer)).
 When you exercise intensely, the supply of oxygen is one of the most noticeable limits to your performance - you start gasping and panting! And if you can't get enough oxygen, you move to the [anaerobic zone](https://en.wikipedia.org/wiki/Anaerobic_exercise) and your legs produce lactic acid, which means they will soon be turning to jelly!
 
 ## Lungs
@@ -26,7 +26,7 @@ Your legs are where the oxygen is put to work. As muscles contract, they consume
 
 ## Endurance
 Endurance is how long you can run at a reasonable pace for. Generally endurance comes into the picture when the intensity is low enough that you can run for over 30 minutes. Endurance is a factor of how long your muscles can operate for, and how long your body can fuel the run. 
-As your muscles become more efficient and you have more muscle fibres, you can run for longer, as long as your body can fuel it. The primary fuel source for most people is carbohydrate from your liver, so as you train more, your liver learns to store more fuel, allowing you to exercise for longer.
+As your muscles become more efficient and stronger, you can run for longer, as long as your body can fuel it. The primary fuel source for most people is carbohydrate from your muscles and liver, so as you train more, your body learns to store more fuel, allowing you to exercise for longer.
 
 ## VO2 max
 [VO2 max](https://en.wikipedia.org/wiki/VO2_max) is considered the best measure of how fit your aerobic system is. It is the maximal rate of oxygen consumption during exercise - ie, how much oxygen can your body get to its muscles, and how much can the muscles use. So it is a test of the maximum throughput of legs, lungs and heart. 

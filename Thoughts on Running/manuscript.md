@@ -61,7 +61,7 @@
 ---
 
 # Executive Summary
-To get better at running, just run more. The number of kilometres you run each week is the biggest factor determining how fast and far you can run. Almost every time, someone running 10kms / week will be faster than someone that doesn't run. And someone that runs 50kms / week will be faster than someone running 10kms. And someone that runs 150kms / week will be faster than someone that runs less than 100kms / week. 
+To get better at running, just run more. The number of kilometres you run each week is the biggest factor determining how fast and far you can run. Almost every time, someone running 10km / week will be faster than someone that doesn't run. And someone that runs 50km / week will be faster than someone running 10km. And someone that runs 150km / week will be faster than someone that runs less than 100km / week. 
 
 But *how* you run these kilometres will make a big difference to your results.
 
@@ -115,9 +115,9 @@ Note that I have left the mental health benefits of running out of this booklet 
 Who am I, and why might you consider listening to me? 
 
 I am a runner. I have been for as long as I can remember. I recall coming second in my year 4 cross country race and being displeased. I am now in my 40s, and have been running fairly consistently since my early teens. I was never elite, but did rise to the level of enthusiastic amateur.
-I have run several marathons, even a few ultra marathons, many half marathons, 10kms, parkruns, etc. I have logged around 10,000kms on Strava, and many kilometres before that site existed. I have reasonable PBs of 35mins for 10k, 77 minutes for half marathon. My chief training partner during my semi-serious training period (and sister) represented Australia in the 100km road world championships. 
+I have run several marathons, even a few ultra marathons, many half marathons, 10km races, parkruns, etc. I have logged around 10,000km on Strava, and many kilometres before that site existed. I have reasonable PBs of 35mins for 10k, 77 minutes for half marathon. My chief training partner during my semi-serious training period (my sister) represented Australia in the 100km road world championships. 
 
-In short, I have spent a lot of time running, talking about running, recovery from running, thinking about running, being injured because of running, and reading about running. I have made lots of mistakes, and learned lots of things the hard way.
+In short, I have spent a lot of time running, talking about running, recovering from running, thinking about running, being injured because of running, and reading about running. I have made lots of mistakes, and learned lots of things the hard way.
 
 More recently, I have found myself informally offering advice to younger folks about their running, to the point that I decided I should write it down, and maybe some of it will be useful to someone. And so here we are.
 
@@ -127,7 +127,7 @@ More recently, I have found myself informally offering advice to younger folks a
 ## Disclaimer
 Everything here is my personal opinion. I am not a doctor or medical professional. I have no relevant qualifications or formal education in any relevant medical field. Think about whether anything I say makes sense for you, and if you decide to follow it that is entirely your decision, and the consequences are yours. 
 
-New runners need to speak to your doctor first if you have a heart condition, and to stop and get help for chest pain or fainting.
+If you have a heart condition, speak to your doctor before you start running. If you get chest pain or feel faint, stop and get medical help.
 
 _This website and its contents are not intended to replace professional medical advice, diagnosis, or treatment. Always seek the advice of your physician or other qualified health provider with any questions you may have regarding a medical condition._
 
@@ -151,7 +151,7 @@ Some tips to help you get going:
 2. Do the journey with someone else. Having a training partner, or joining a running group (some have specific courses for people starting out), or convincing someone to join you when they can helps with motivation a lot.
 3. Find a dedicated, regular time. Everyone is busy, nobody has lots of spare time. But find a time that works for you and commit to it. Once you miss a few sessions, it is so easy to become demotivated and give up. But you can't reach the point of giving up if you don't miss a single session! Really commit, especially for the first few months when the habit is still forming.
 4. Bribe yourself. Get a coffee and / or croissant afterwards. Have a chocolate. Whatever short term bribe you need to get through the start and to the point where you can enjoy running for what it is. The long term exercise benefit once you form the habit will far outweigh any short term, sugar / caffeine based bribery you need to get there.
-5. Once you can cover 5kms, look into a local [parkrun](https://www.parkrun.com/). A free (completely free), casual 5km run (or walk) every week - and there are thousands around the globe. It's a great way to start the weekend, and can make a great commitment to a regular running routine. I've only gotten into parkrun relatively recently, but I am a huge fan.
+5. Once you can cover 5km, look into a local [parkrun](https://www.parkrun.com/). A free (completely free), casual 5km run (or walk) every week - and there are thousands around the globe. It's a great way to start the weekend, and can make a great commitment to a regular running routine. I've only gotten into parkrun relatively recently, but I am a huge fan.
 6. Within the first few weeks, pick a running event that is a little bit scary, a little bit further than you think you can go, and enter it. Having a hard target date that you are preparing for helps to keep you focused and motivated through the tough early stages.
 
 # Just Do It
@@ -179,7 +179,7 @@ Consistency is your friend. You want to be sustainable, consistent, and focus on
 
 Trying to run too far, too fast, will guarantee illness and / or injury, forcing you to stop running and slowing down your long term progress. 
 
-To give some perspective, a famous Australian running coach once said "after a runner has been on a high volume program (150kms+ per week) for three or four years, then you'll know what they are capable of". 
+To give some perspective, a famous Australian running coach once said "after a runner has been on a high volume program (150km+ per week) for three or four years, then you'll know what they are capable of". 
 
 ---
 
@@ -214,7 +214,7 @@ A runner that isn't strong will dread a hill, because their heart rate will skyr
 A strong runner will look forward to hills because everyone else will slow down and they will move ahead in a race.
 
 ## Limiting factor
-The [Theory of Constraints](https://en.wikipedia.org/wiki/Theory_of_constraints) applies to running fitness. You can only run a race as fast as your *slowest* dimension. ie, you might have endurance to run all day, but if your maximum sustainable speed is slow, you will only be able to finish the race slowly. If you have speed galore, but can only cover 2kms before hitting the wall, that 10km run is _really_ going to hurt. That is why it is important to train in all three dimensions, which is what the three key workouts do, and why this approach is so effective.
+The [Theory of Constraints](https://en.wikipedia.org/wiki/Theory_of_constraints) applies to running fitness. You can only run a race as fast as your *slowest* dimension. ie, you might have endurance to run all day, but if your maximum sustainable speed is slow, you will only be able to finish the race slowly. If you have speed galore, but can only cover 2km before hitting the wall, that 10km run is _really_ going to hurt. That is why it is important to train in all three dimensions, which is what the three key workouts do, and why this approach is so effective.
 
 ---
 
@@ -229,7 +229,7 @@ The [Theory of Constraints](https://en.wikipedia.org/wiki/Theory_of_constraints)
 ## Long run
 The long run is the most important session of the week, meaning that it offers the most benefit and produces the greatest improvement. It mostly targets the endurance dimension of fitness, but will benefit the other dimensions too.
 
-A long run is just that, a run that is significantly longer than your other runs. What I mean by long is building to 90 - 150 minutes, or 16 - 25kms. Running this distance forces your body to adapt in several ways. You will increase in endurance, your body will store more fuel, your muscles will be able to function for longer, and your aerobic system (heart, lungs and oxygen based muscle activity) will become more efficient. This is the most valuable run because it creates so many adaptations in the body.
+A long run is just that, a run that is significantly longer than your other runs. What I mean by long is building to 90 - 150 minutes, or 16 - 25km. Running this distance forces your body to adapt in several ways. You will increase in endurance, your body will store more fuel, your muscles will be able to function for longer, and your aerobic system (heart, lungs and oxygen based muscle activity) will become more efficient. This is the most valuable run because it creates so many adaptations in the body.
 
 ### How to get started
 Having read the importance of [patience](#patience) and [consistency](#consistency), you wouldn't jump into anything significantly longer than your current sessions, would you? Good, I thought not.
@@ -334,7 +334,7 @@ I know that pretty much everything in this book talks about preventing injuries,
 
 The cause of most running related injuries is "overuse", such as a muscle tear, or a tendon that is very, very unhappy with you - but at a higher level, the problem is that different parts of your body adapt at different rates, and you can only safely increase the load at the rate of the *slowest* part. Your aerobic system and muscle strength can adapt relatively quickly, but other parts like tendons and bones only adapt much more slowly. So you will feel like you can run faster - and you can. For a little while. Most running related injuries are delayed 4-6 weeks after the load is increased. Your body can and will tolerate a rapid increase in load. For a little while. But it will catch up with you eventually. I am currently recovering from an injury caused by weak calves. I went on a long trip with limited ability to run. When I returned I eased back into it. All seemed to be going well, but my aerobic system and large muscles adapted faster than my calves, and I wanted to get back to where I was before the trip so wasn't patient enough. My calves couldn't keep up with the demand I was putting on them and let me know by exploding mid run (of course, at the furthest point away from my house).
 
-A related cause of problems is muscular imbalance - like when your hamstrings become 50% stronger (and tighter). What used to be relatively balanced between a muscle pair can become very unbalanced, which can pull on joints, or mess with the alignment of your legs - and your knees will let you know! Running emphasises certain muscle groups (especially hamstrings, unfortunately biceps not so much) and without any conditioning work, these imbalances will continue to grow until they eventually become too strong and tight and cause you problems. Most muscles are paired, so hamstring strength must be balanced by quad strength, etc.
+A related cause of problems is muscular imbalance - like when your hamstrings become stronger (and tighter). What used to be a relatively balanced muscle pair can become very unbalanced, which can pull on joints, or mess with the alignment of your legs - and your knees will let you know! Running emphasises certain muscle groups (especially hamstrings, unfortunately biceps not so much) and without any conditioning work, these imbalances will continue to grow until they eventually become too strong and tight and cause you problems. Most muscles are paired, so hamstring strength must be balanced by quad strength, etc.
 
 
 The major factors contributing to running injuries are running volume and running intensity.
@@ -387,7 +387,7 @@ A really interesting approach along these lines was this video about micro dosin
 
 A word on physiotherapists - they can be absolute lifesavers. I have visited many over the years, some amazing, some less so. I would say you need to be discerning in your choice of physio - ideally ask your running friends for a recommendation. Or research a physio near you on running groups or affiliated in some way with runners. If that doesn't help, at least look for a sports physio, and give them a call asking if there is a specific person that specialises in runners. A good physio that knows runners is going to be hugely valuable to you.
 
-A word on [chiropractors](https://en.wikipedia.org/wiki/Chiropractic). Read about the history and scientific evidence of the profession before booking your appointment.
+A word on [chiropractors](https://en.wikipedia.org/wiki/Chiropractic) - read about the history and scientific evidence of the profession before booking your appointment.
 
 ---
 
@@ -409,7 +409,7 @@ When some physical load is put on us, our bodies naturally adapt to be able to b
 
 So lifting weights causes your body to grow more muscle fibres, which makes you better able to lift that weight (and larger weights) in the future.
 
-Part of running is creating new muscle fibres, but the strongest people are not the fastest runners, and vice versa.
+Part of running is increasing the size and strength of muscle fibres, but the strongest people are not the fastest runners, and vice versa.
 
 In part, this is because of the [Three dimensions](#three-dimensions) of running fitness, ie strength is just one component. But there is a lot more detail about how training works.
 
@@ -418,7 +418,7 @@ Most runners operate in the [aerobic zone](https://en.wikipedia.org/wiki/Aerobic
 ## Heart
 Your heart pumps blood around your body. When you are exercising, your muscles need blood primarily to supply oxygen. A heart that is stronger and can pump more blood will make more oxygen available to your muscles. 
 An indicator of your heart's condition is your resting heart rate. As you become fitter, your resting heart rate becomes lower - ie, you need fewer heartbeats to meet your body's requirements at rest.
-Your [maximum heart rate](https://en.wikipedia.org/wiki/Heart_rate#Maximum_heart_rate) is a little different, it is unlikely to move much as a result of fitness. One rule of thumb for maximum heart rate is 220 minus your age - but this is super rough and can vary a lot from person to person. A more accurate measure for you is to conduct a [field test](https://www.mcmillanrunning.com/max-heart-rate-calculator/#how-to-field-test-your-real-max-hr-the-mcmillan-field-test).
+Your [maximum heart rate](https://en.wikipedia.org/wiki/Heart_rate#Maximum_heart_rate) is a little different, it is unlikely to move much as a result of fitness. One rule of thumb for maximum heart rate is 220 minus your age - but this is super rough and can vary a lot from person to person. A more accurate measure for you is to conduct a [field test](https://www.mcmillanrunning.com/max-heart-rate-calculator/#how-to-field-test-your-real-max-hr-the-mcmillan-field-test). (Note this is an intense effort - beginners or those with heart conditions should get medical advice first - refer to my [disclaimer](#disclaimer)).
 When you exercise intensely, the supply of oxygen is one of the most noticeable limits to your performance - you start gasping and panting! And if you can't get enough oxygen, you move to the [anaerobic zone](https://en.wikipedia.org/wiki/Anaerobic_exercise) and your legs produce lactic acid, which means they will soon be turning to jelly!
 
 ## Lungs
@@ -431,7 +431,7 @@ Your legs are where the oxygen is put to work. As muscles contract, they consume
 
 ## Endurance
 Endurance is how long you can run at a reasonable pace for. Generally endurance comes into the picture when the intensity is low enough that you can run for over 30 minutes. Endurance is a factor of how long your muscles can operate for, and how long your body can fuel the run. 
-As your muscles become more efficient and you have more muscle fibres, you can run for longer, as long as your body can fuel it. The primary fuel source for most people is carbohydrate from your liver, so as you train more, your liver learns to store more fuel, allowing you to exercise for longer.
+As your muscles become more efficient and stronger, you can run for longer, as long as your body can fuel it. The primary fuel source for most people is carbohydrate from your muscles and liver, so as you train more, your body learns to store more fuel, allowing you to exercise for longer.
 
 ## VO2 max
 [VO2 max](https://en.wikipedia.org/wiki/VO2_max) is considered the best measure of how fit your aerobic system is. It is the maximal rate of oxygen consumption during exercise - ie, how much oxygen can your body get to its muscles, and how much can the muscles use. So it is a test of the maximum throughput of legs, lungs and heart. 
@@ -454,6 +454,10 @@ Training is subject to the law of [diminishing returns](https://en.wikipedia.org
 
 # The body
 
+  - [The body's energy systems](#the-bodys-energy-systems)
+  - [The body's fuel systems](#the-bodys-fuel-systems)
+  - [The Central Governor Theory](#the-central-governor-theory)
+  - [Running form](#running-form)
 
 
 ---
@@ -474,9 +478,7 @@ One of the key objectives of interval training and long run training is not just
 
 ## The body's fuel systems
 
-Note that this section can be risky for people with diabetes or a history of disordered eating. Please read my [disclaimer](#disclaimer)!
-
-You are running comfortably below your aerobic threshold, your muscles are ticking along nicely, your oxygen supply is keeping up - why can't you just keep going indefinitely? What eventually stops you?
+You are running comfortably below your anaerobic threshold, your muscles are ticking along nicely, your oxygen supply is keeping up - why can't you just keep going indefinitely? What eventually stops you?
 
 Fuel is probably the answer.
 
@@ -495,9 +497,11 @@ Ingest carbohydrates, and have your body refuel while you are running. This is w
 
 Note that the point of prevention is not to wait until you hit the wall to start eating - you will want to start early (even before the race starts) and consume at a relatively even rate throughout the event. (Although if you do have the misfortune of meeting a wall, eating will help get things back on track).
 
-[This](https://marathonhandbook.com/how-sabastian-sawe-fueled-his-sub-two-hour-marathon-london/) is a super interesting read about how Sebastian Sawe fuelled his sub two hour marathon, to give an idea of how serious this aspect is in elite events.
+[This](https://marathonhandbook.com/how-sabastian-sawe-fueled-his-sub-two-hour-marathon-london/) is a super interesting read about how Sabastian Sawe fuelled his sub two hour marathon, to give an idea of how serious this aspect is in elite events.
 
 ### Mitigation
+Note: Fasted runs and low-carb diets can be risky for people with diabetes or a history of disordered eating. Please read my [disclaimer](#disclaimer)!
+
 When you run out of carbohydrates, you slow down, but the lights stay on. You can still walk and talk and breathe. This is probably because your body doesn't let you use all the fuel you have, but also because you have an alternate fuel source - fat.
 While the body will preference carbs, if there are none available it will use fat to power exercise. With training, fat can be almost as effective an energy source as carbs are - but most runners almost never train using fat as a fuel. This is because when carbs are in your body, that is what will be used. In order to target fat as an energy source, you need to deplete yourself entirely of carbs - either by not eating them in the first place (think the [keto diet](https://en.wikipedia.org/wiki/Low-carbohydrate_diet#Ketogenic_diet), Atkins diet, [LCHF](https://en.wikipedia.org/wiki/Low-carbohydrate_diet), etc), or by doing your long run fasted. ie, avoid carbs at dinner the night before and then do your long run in the morning, avoiding all carbs. If your body's store is low enough, and you run far enough, you will force it to start using fat. And like any training, the more you do it, the more your body will adapt to make it efficient.
 With enough practise, your body will become proficient at switching between the two energy sources, greatly reducing the consequences of running out of carbs.
@@ -550,7 +554,7 @@ Anyhow, thinking about how you would run if you didn't have shoes vs how you run
 ### Overstriding 
 Overstriding is taking steps that are too large. More specifically, when your foot lands in front of your centre of gravity. This causes a couple of problems.
 * Applying the brakes at each step. Think about what happens when you take big steps that land well in front of you: you're repeatedly extending your foot out in front of your centre of mass and then putting your full weight onto it. From a momentum perspective, this is like applying a small brake with every single step. Your weight is now ahead of you, and you have to work to get up and over it before you can drive forward again. Do this tens of thousands of times in a race and you've wasted a huge amount of energy that could have been spent on moving forward instead.
-* Vertical movement. In order to take these big steps, you are much more likely to bounce up and down higher than you would taking smaller steps. Given races are usually horizontal, vertical movement doesn't really help and should be minimised. Think about the maths: lets say you take 40,000 steps in a marathon. If each step incurs 10cm of vertical movement, thats 4 kilometres of vertical - almost halfway up Mount Everest! Or over 1000 flights of stairs - in addition to the 42 kilometres of horizontal movement! Imagine racing against someone else that only moved 8cm vertically each step, they would remove 800m (approximately 300 flights of stairs) of vertical climb from their race!
+* Vertical movement. In order to take these big steps, you are much more likely to bounce up and down higher than you would taking smaller steps. Given races are usually horizontal, vertical movement doesn't really help and should be minimised. Think about the maths: lets say you take 40,000 steps in a marathon. If each step incurs 10cm of vertical movement, that's 4 kilometres of vertical - almost halfway up Mount Everest! Or over 1000 flights of stairs - in addition to the 42 kilometres of horizontal movement! Imagine racing against someone else that only moved 8cm vertically each step, they would remove 800m (approximately 300 flights of stairs) of vertical climb from their race!
 * The impact of impact. Related to vertical movement, the amount of force your body must absorb with each step is directly related to the height you are landing from. While the impact of a single stride is (hopefully) very small, the cumulative impact through your bones, joints, and tendons grows large. Reducing your vertical movement from 10cm to 8cm reduces this cumulative impact by 20%. To give you an idea, average runners will have around 10cm vertical per stride, while elite marathoners will be [about half that](https://runnersconnect.net/improve-your-vertical-oscillation-for-better-running-performance/).
 
 A more efficient stride is to land close to your centre of mass, and have your stride push out behind you. This removes the braking effect, and is likely to encourage less vertical motion and therefore less impact. For most of us office workers that sit all day, we will need to stretch our hip flexors to allow a longer stride behind us.
@@ -588,6 +592,11 @@ Having said that, it is possible to over pronate, which can cause problems. This
 # Race Day
 So the day you've been preparing for is finally here. How do you make the most of your training? Given the time, energy, effort and money that entering a race costs, most people understandably want to complete it as fast as they can.  Here is some advice I have learned - mostly the hard way - along the way.
 
+  - [Tapering](#tapering)
+  - [Nothing new on race day](#nothing-new-on-race-day)
+  - [Carb loading](#carb-loading)
+  - [Running the race](#running-the-race)
+  - [After race day](#after-race-day)
 
 ---
 
@@ -613,12 +622,12 @@ Shoes, clothes, hats, sunscreen, etc. are all things that should be very easy to
 
 You'll want a low risk dinner the night before - I go for basic comfort food (spaghetti bolognaise). It's not the time to try something new or adventurous. Watch [this video](https://www.youtube.com/watch?v=pViwzUzVtdw) for a devastating mistake by Hans Troyer before the Western States 100, 2026. Same goes for breakfast, make sure it's something you are used to running with. It's not the time to try a third bowl of porridge, or a new super smoothie etc. 
 
-Drinks and nutrition during the event are a little harder - particularly if you are relying on what will be provided along the course. But most races will provide some information about the brands and types of food and drink available on the way - its a good idea to try it out in a couple of training runs beforehand. You *really* don't want to discover on the day that the energy drink they provide on the course violently disagrees with your digestive system. You also might want to try out how much food works for you. For example, you might want to try consuming 50 grams of carbs every 10kms, or 20 every 5kms - you really want to work out what feels best for your body before race day. (For reference, elites aim for 100-120 grams per hour).
+Drinks and nutrition during the event are a little harder - particularly if you are relying on what will be provided along the course. But most races will provide some information about the brands and types of food and drink available on the way - it's a good idea to try it out in a couple of training runs beforehand. You *really* don't want to discover on the day that the energy drink they provide on the course violently disagrees with your digestive system. You also might want to try out how much food works for you. For example, you might want to try consuming 50 grams of carbs every 10km, or 20 every 5km - you really want to work out what feels best for your body before race day. (For reference, elites aim for 100-120 grams per hour).
 
 It's worth familiarising yourself with the course so you know where you are and what is coming up. Ideally you would run on as much of the course beforehand as you can. While that might not always be possible, you want to get as close to race day conditions in your training as you can. Think of things like:
 * What is the terrain? Hilly or flat?
 * What is the surface? Road, grass, fire trail, sand?
-* What will the temperature likely to be?
+* What is the temperature likely to be?
 * How far apart are the aid stations? Will you need to carry water and food?
 * Are there single track sections to be aware of where you could get stuck behind other runners
 * What time of day will you be running?
@@ -640,7 +649,7 @@ To recap the [body's fuel](#the-bodys-fuel-systems) section, most people will us
 
 The most efficient (and therefore fastest) race you can run is to run at an even pace that leaves you completely spent right at the finish line. This is because going faster uses more energy, so you'll have to slow down later in the race to compensate - but going slow and leaving some energy in reserve means you could have run faster. Now of course a precisely even pace that is the fastest you can run on the day is difficult to get right, but the closer you can get to that, the better your result will be.
 ### How to pace
-Some runners like to run by feel, some stick to strict pacing schedules and some are in between. I would suggest that until you have a good feel for racing, set a target pace to start with, and go no faster than the target pace until at least halfway through. If you are still feeling good, then gradually start increasing the speed - but keep in mind the last 5kms will feel a lot harder than the first 5kms, so wait until the last third (or beyond) before giving it everything. How to pick a target pace? Hopefully your training run has given you some idea of what's possible. There are calculators online that can convert the time at one distance to likely times at other distances - but keep in mind that you can run faster on race day than in training.
+Some runners like to run by feel, some stick to strict pacing schedules and some are in between. I would suggest that until you have a good feel for racing, set a target pace to start with, and go no faster than the target pace until at least halfway through. If you are still feeling good, then gradually start increasing the speed - but keep in mind the last 5km will feel a lot harder than the first 5km, so wait until the last third (or beyond) before giving it everything. How to pick a target pace? Hopefully your training run has given you some idea of what's possible. There are calculators online that can convert the time at one distance to likely times at other distances - but keep in mind that you can run faster on race day than in training.
 
 ### Perceived effort vs speed
 As your body fatigues, a few things happen - you will tend to slow down, your perceived effort (how hard it _feels_ like you are running) will increase, or both. This is because you become less efficient as you fatigue - which is why you can run the first kilometre faster and with less effort than the 23rd.
@@ -654,7 +663,7 @@ I like to think of races in thirds - and this works for races of pretty much any
 Ideally you can do some sort of warm up before the race starts - otherwise your heart rate will skyrocket and your muscles are at risk of exploding. A gentle jog, a few strides or run throughs and you should be good to go. 
 If you have to warm up standing in the crowd at the start line, do your best jogging on the spot, jumping jacks, high knees, heels up at the back etc. Anything to get the muscle temperature up and the heart working a little. The longer the race, the less energy you'll want to spend on a warm up - but a little is still valuable.
 ### The start
-The start of a race is a bit special and deserves its own section. Depending on the size and seriousness of the event, there might be official waves, or the whole thing might be self seeded. Your goal is to get through the first couple of kilometres as efficiently as possible. The ideal outcome is to be running at your desired pace in a straight line, and not having to dodge or get jostled by anyone - and that relies on somehow having a well organised self seeding. You want faster people to be in front of you, and slower people behind you - but that's easier said than done! Try and guess where you might want to be to start out. It's easy to get caught up in the energy and excitement and find yourself burning way too much energy by starting way too fast. After maybe a short spurt to get a bit of space, you want to take a few deep breaths, and make sure you are going relatively easy. The energy people spend ducking, diving, dodging, and weaving in the first 500m could probably be worth a couple of minutes if used in the last few kms instead!
+The start of a race is a bit special and deserves its own section. Depending on the size and seriousness of the event, there might be official waves, or the whole thing might be self seeded. Your goal is to get through the first couple of kilometres as efficiently as possible. The ideal outcome is to be running at your desired pace in a straight line, and not having to dodge or get jostled by anyone - and that relies on somehow having a well organised self seeding. You want faster people to be in front of you, and slower people behind you - but that's easier said than done! Try and guess where you might want to be to start out. It's easy to get caught up in the energy and excitement and find yourself burning way too much energy by starting way too fast. After maybe a short spurt to get a bit of space, you want to take a few deep breaths, and make sure you are going relatively easy. The energy people spend ducking, diving, dodging, and weaving in the first 500m could probably be worth a couple of minutes if used in the last few kilometres instead!
 
 ### Nutrition
 In a race over an hour or so, for maximum performance you really want to eat as much as your body can tolerate - the more fuel you can take on, the more fuel you'll have available, the lower the chance of this being the bottleneck that limits your performance. The longer the race, the more important nutrition becomes. Your body can store up to around 2 hours of energy - beyond that you definitely need to eat. But even shorter races might feel better with some energy inputs. 
@@ -664,7 +673,7 @@ Cramps suck. They hurt, they're uncomfortable, they're unpredictable, and they s
 The direct cause of cramps is like a short circuit - the nerves tell all the muscle fibres to contract all at once, so they do. But why the nerves do this is less clear. The current thinking is that most cramps are caused by fatigue or over-exertion - ie, pushing the muscles beyond what they have been trained to do. 
 Some older schools of thought linked cramps to low electrolytes especially sodium (ie salt) and magnesium - and while this might be the case for some people, supplementing them does not guarantee a cramp-free run. The most evidence for effectively avoiding cramps is to train more.
 
-Fun side note - when running my first road marathon, I made just about every mistake there was to make. Undertrained, under fuelled, went out too hard, exploded right on the 30km mark. Anyhow, as I was about 5kms from the finish, struggling along trying not to die, I got a cramp in my calf. Then in my quad. Then my other calf. And hamstring. All within about 30 seconds. I lost my balance and fell, literally lying in a gutter for a couple of minutes, totally unable to stand up. A spectator looked down at me and said "Don't give up". I responded with something like "Yup, I'll keep going as soon as I can stand up again". So, yeah, cramps are no fun.
+Fun side note - when running my first road marathon, I made just about every mistake there was to make. Undertrained, under fuelled, went out too hard, exploded right on the 30km mark. Anyhow, as I was about 5km from the finish, struggling along trying not to die, I got a cramp in my calf. Then in my quad. Then my other calf. And hamstring. All within about 30 seconds. I lost my balance and fell, literally lying in a gutter for a couple of minutes, totally unable to stand up. A spectator looked down at me and said "Don't give up". I responded with something like "Yup, I'll keep going as soon as I can stand up again". So, yeah, cramps are no fun.
 
 ### The wall
 The most famous element of any marathon. Hitting the wall, carrying an elephant, catching a piano - all nicknames for the indescribable feeling of your body running out of fuel. For most people, this means depleting all of your carbohydrates, and switching to what is generally an untrained source of energy - fat. It's literally like you just ran out of petrol. At one point, you're cruising along thinking maybe you'll somehow get away with it and make it to the finish line. Then all of a sudden, the lights will dim. Your vision will go funny. Your body will lose the ability to obey you. Moving forward at any sort of speed just isn't possible. You literally have run out of petrol. Your body has consumed all the carbs that were available, so now it has basically stopped. 
@@ -698,8 +707,8 @@ Here are some not-fully-formed thoughts on kids and running:
 2. Keep it fast and short. If kids are interested in how to get faster or fitter, start with some pretty easy interval style sessions - ie, run a short distance and have a break. Repeat it a few times. Try and keep it fun (challenge them to beat a time, race them - maybe letting them win occasionally - make it a relay etc).
 3. Role model - you don't need to invite or force them to go running with you. If you run regularly, eventually they'll want to join you - never ever ever say no! Throw your planned session out the window if you need to. Let them join in your warm up, or whatever it might be. 
 4. The goal is to get kids to have positive associations with running, not to get them fast. Don't make it serious, don't record times etc. Just make it a positive thing, to set them up for a life of enjoyable running. Maybe in late high school they _might_ start taking it more seriously, but until then don't stress about results. Make the activity about the fun part - not the results.
-5. When they are ready, try and make it a routine. My kid and I do parkrun on Saturday mornings. And then he gets a milkshake. I often walk / jog it with him. We sometimes spend most of the time chatting. He sometimes finishes near the back of the pack. I curb my frustration, knowing that eventually he'll get faster. But he loves it, and wants to go every week. And thats my main goal for now. Him being fast now is nothing compared to raising a child that enjoys running for the rest of their life.
-6. Young kids don't need to run far! Young kids aren't built for long distances - 5kms is a super long way for anyone below 10, and for most kids below about 13. I don't think children need to focus on anything longer than 5-10kms until after high school. Instead, they can spend any extra effort that they want to on getting faster. Most elite runners started out being fast at short distances, and then increasing the length of their races - very rarely do people go the other way. It is much easier for a fast 800m runner to become a fast 10km runner, than for a slow 10km runner to become a fast 800m runner.
+5. When they are ready, try and make it a routine. My kid and I do parkrun on Saturday mornings. And then he gets a milkshake. I often walk / jog it with him. We sometimes spend most of the time chatting. He sometimes finishes near the back of the pack. I curb my frustration, knowing that eventually he'll get faster. But he loves it, and wants to go every week. And that's my main goal for now. Him being fast now is nothing compared to raising a child that enjoys running for the rest of their life.
+6. Young kids don't need to run far! Young kids aren't built for long distances - 5km is a super long way for anyone below 10, and for most kids below about 13. I don't think children need to focus on anything longer than 5-10km until after high school. Instead, they can spend any extra effort that they want to on getting faster. Most elite runners started out being fast at short distances, and then increasing the length of their races - very rarely do people go the other way. It is much easier for a fast 800m runner to become a fast 10km runner, than for a slow 10km runner to become a fast 800m runner.
 
 
 

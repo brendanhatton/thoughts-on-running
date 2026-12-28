@@ -1,5 +1,5 @@
 # Executive Summary
-To get better at running, just run more. The number of kilometres you run each week is the biggest factor determining how fast and far you can run. Almost every time, someone running 10kms / week will be faster than someone that doesn't run. And someone that runs 50kms / week will be faster than someone running 10kms. And someone that runs 150kms / week will be faster than someone that runs less than 100kms / week. 
+To get better at running, just run more. The number of kilometres you run each week is the biggest factor determining how fast and far you can run. Almost every time, someone running 10km / week will be faster than someone that doesn't run. And someone that runs 50km / week will be faster than someone running 10km. And someone that runs 150km / week will be faster than someone that runs less than 100km / week. 
 
 But *how* you run these kilometres will make a big difference to your results.
 
