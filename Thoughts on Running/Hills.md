@@ -3,14 +3,14 @@ Hills are the third of the key workouts, and deliberately so. While hill session
 
 Having the strength to take on hills without having your body freak out feels really good. Hills are also a good way to strengthen your muscles and tendons without needing to run too far, which serves to protect you from injury.
 
-Most races have some hills, and some seem to deliberately seek out as much as they can ([six foot](https://www.sixfoot.com/caves-house-finish-elevation-and-map), [coast to kosci](https://coasttokosci.com/course/), [uta](https://uta.utmb.world/races/UTA100), [utmb](https://en.wikipedia.org/wiki/Ultra-Trail_du_Mont-Blanc#Route) ) - so if you have a specific race in mind, definitely check out the profile and determine how much hill training you should incorporate in your preparation.
+Most races have some hills, and some seem to deliberately seek out as much as they can ([Six Foot Track](https://www.sixfoot.com/caves-house-finish-elevation-and-map), [Coast to Kosci](https://coasttokosci.com/course/), [UTA](https://uta.utmb.world/races/UTA100), [UTMB](https://en.wikipedia.org/wiki/Ultra-Trail_du_Mont-Blanc#Route)) - so if you have a specific race in mind, definitely check out the profile and determine how much hill training you should incorporate in your preparation.
 
 Hills can be combined with either long runs or speed sessions (somewhat). A long, hilly run can work both dimensions, or short hill reps can (somewhat) help with both speed and strength.
 
 For most casual runners, incorporating hills somewhere in your regular weekly runs will be enough. Just don't dodge them forever, because one day you'll get caught out!
 
 ### How to get started
-So you've decided you want to be a strong runner. What not?
+So you've decided you want to be a strong runner. Why not?
 As always, start small and build gradually but consistently. 
 #### Option 1 - Hills as a session
 If you want to add a hill specific session, the approach is similar to an interval session, but on a hill.
@@ -25,7 +25,7 @@ If you want to add a hill specific session, the approach is similar to an interv
 	* Keep your head and torso up, shoulders open so your lungs have lots of air
 	* Use your glutes and calves to power you forward
 	* Be strong
-* The ideal pace is a similar goal to intervals, you want all your reps to be roughly equally paced, and you want to feel pretty tired by the end
+* The ideal pace is similar to intervals, you want all your reps to be roughly equally paced, and you want to feel pretty tired by the end
 * If you can't hold your form, or you are massively out of breath, you need to slow down. This is a strength session, if you can't keep the right muscles engaged, you won't get the benefit
 * Once you finish the rep, either walk or jog back, and repeat
 * The next week you can go a bit harder and / or add a rep depending on how you felt after your last session. 

@@ -5,7 +5,7 @@ Running fitness has three broad dimensions:
 3. Strength
 
 ## Endurance
-Endurance means how far you can cover, or how long you can keep running for. Hitting the wall or running out of gas is a common feeling for reaching the limit of your endurance, your body simply cannot keep going.
+Endurance means how far you can cover, or how long you can keep running for. Hitting the wall or running out of gas is a common sign you've reached the limit of your endurance: your body simply cannot keep going. 
 
 ## Speed
 How fast can you run? What speed can you sustain for a medium distance? What speed can you maintain for a long distance? Training for speed is different to training for endurance, it is a different dimension.

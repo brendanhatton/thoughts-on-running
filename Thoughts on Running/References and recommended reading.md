@@ -10,13 +10,13 @@ The ultimate tome of running wisdom is [Lore of Running](https://www.google.com.
 [Ultramarathon Man: Confessions of an All-Night Runner](https://www.goodreads.com/en/book/show/87632.Ultramarathon_Man) is an entertaining recollection of one man's journey to becoming a legendary ultra runner.
 
 ## What I Talk About When I Talk About Running
-[What I Talk About When I Talk About Running](https://en.wikipedia.org/wiki/What_I_Talk_About_When_I_Talk_About_Running) A recollection of the impact running has had on this Murakami's life
+[What I Talk About When I Talk About Running](https://en.wikipedia.org/wiki/What_I_Talk_About_When_I_Talk_About_Running) - A recollection of the impact running has had on Haruki Murakami's life.
 
 ## The terrible and wonderful reasons why I run long distances
 [The terrible and wonderful reasons why I run long distances](https://theoatmeal.com/comics/running) - a multi-part comic by The Oatmeal that is pretty on point.
 
 ## The Perfect Mile
-[The Perfect Mile](https://en.wikipedia.org/wiki/The_Perfect_Mile) is a recount of the race to be the first person to run a sub 4 minute mile.
+[The Perfect Mile](https://en.wikipedia.org/wiki/The_Perfect_Mile) is an account of the race to be the first person to run a sub 4 minute mile.
 
 ## Heart of a Champion
 [Heart of a Champion](https://www.goodreads.com/en/book/show/7222184-heart-of-a-champion) is not specifically about running, but a recollection of the life and career of Greg Welch, a great Australian runner turned triathlete.
