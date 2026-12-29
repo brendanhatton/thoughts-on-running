@@ -27,6 +27,7 @@ longform:
     - The body
     - - The body's energy systems
       - The body's fuel systems
+      - Heat and hydration
       - The Central Governor Theory
       - Running form
     - Race day
